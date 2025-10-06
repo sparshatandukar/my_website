@@ -7,3 +7,9 @@ h1{
     text-align: center;
     color: rgb(3, 21, 77);
 }
+footer {
+    text-align: center;
+    margin-top: 600px;
+    font-size: 0.9em;
+    color: #555;
+}
